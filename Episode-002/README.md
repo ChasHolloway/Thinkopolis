@@ -62,5 +62,8 @@ Setting: Because Chas Holloway got an assignment to write a column called "Think
 
 Length: 2:26
 
+TEST:
+OPEN HERE:
+[Get the episode MP3](./Thinkopolis%20Files-%20READY.mp3)
 
 
